@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Context Safety Skills</title>
+  <rect width="64" height="64" rx="15" fill="#101129"/>
+  <path fill="#B499FF" d="M10 20a9 9 0 0 1 9-9h24a9 9 0 0 1 9 9v11a9 9 0 0 1-9 9H29L18 50V40a9 9 0 0 1-8-9Z"/>
+  <path d="M20 21h20M20 29h11" fill="none" stroke="#101129" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 53h10c6 0 11-5 11-11v-4" stroke="#101129" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M27 53h10c6 0 11-5 11-11v-4" stroke="#F2FF45" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="m38 39 10-11 10 11Z" fill="#F2FF45" stroke="#101129" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Chat Context"
+  short_description: "Catch a wrong project or chat before acting"
+  default_prompt: "Use $check-chat-context to check whether this request belongs to my active task before taking action."

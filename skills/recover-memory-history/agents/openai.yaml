@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recover Memory History"
+  short_description: "Reconcile local ICM versions without overwriting notes"
+  default_prompt: "Use $recover-memory-history to compare my local memory snapshots and preview recoverable versions."
